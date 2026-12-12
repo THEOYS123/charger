@@ -1,0 +1,6 @@
+{
+  "name": "AX CHARGE",
+  "description": "Advanced Battery & Charging Monitor — Pemantau baterai, arus, tegangan, daya, suhu, kesehatan baterai, dan riwayat pengisian real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

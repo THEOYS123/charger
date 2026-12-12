@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AX CHARGE</string>
+    <string name="app_subtitle">Advanced Battery &amp; Charging Monitor</string>
+    <string name="developer_credit">Developed By ~ Ax</string>
+    <string name="telegram_url">https://t.me/flood12333</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_charger">Charger</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="status_charging">Mengisi Daya</string>
+    <string name="status_discharging">Menggunakan Baterai</string>
+    <string name="status_full">Penuh</string>
+    <string name="status_not_charging">Tidak Mengisi</string>
+    <string name="status_unknown">Tidak Diketahui</string>
+    <string name="live_badge">LIVE</string>
+    <string name="live_data_badge">LIVE DATA</string>
+    <string name="not_supported">Tidak didukung perangkat</string>
+    <string name="not_available">Tidak tersedia</string>
+    <string name="battery_side_power_note">Estimasi daya pada sisi baterai (V × I), bukan daya output adaptor.</string>
+    <string name="manual_charger_note">Input manual pengguna, bukan hasil deteksi otomatis sistem.</string>
+    <string name="channel_live_monitor_name">Monitoring Baterai Real-Time</string>
+    <string name="channel_live_monitor_desc">Menampilkan status pengisian daya, arus, tegangan, dan suhu secara langsung</string>
+    <string name="channel_alerts_name">Peringatan Pengisian &amp; Baterai</string>
+    <string name="channel_alerts_desc">Notifikasi saat mulai/selesai mengisi, batas persentase, dan suhu tinggi</string>
+</resources>
